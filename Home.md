@@ -1,6 +1,3 @@
-## Welcome to the roast wiki!
-
-
 ### NOTES TO SELF:
 ***
 
