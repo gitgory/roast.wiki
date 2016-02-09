@@ -3,12 +3,10 @@
 
 When it comes adding the PID control, remember that there is a 2-second delay on the smoothing calculation (see SMOOTH_OFFSET). If you need more responsive PID control, you may need to come up with a better smoothing algorithm.
 
-You are currently outputting to two files: a CSV (the old way, readable in Excel), and TXT (less readable, the standard for the software)... The CSV is nice for now while you are still developing the software (just lower the WRITE_FREQ) but it really should just go away.
-
 You really need to work on making the functions more abstract and not single-purpose.
 
 
-### QUESTIONS FOR JOHN:
+### QUESTIONS:
 ***
 
 All of my questions will amount to this: what are the programming best-practices that I've missed?
